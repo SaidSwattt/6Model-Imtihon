@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./main.css">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#424242] h-full">
+    <header class="bg-[#2A2A2A]">
+        <div class="">
+            <p class="text-black text-center font-bold text-[267px]"><em class="text-blue-400">M</em>OVIES<span
+                    class="text-blue-400">!</span></p>
+        </div>
+        <div class="flex gap-[24px] pb-[40px] justify-center">
+            <input id="input1" class="max-w-[200px] rounded-sm bg-white border-none py-[11px] pl-[10px]" type="search"
+                placeholder="Enter your movie name">
+            <select class="max-w-[100px] rounded-sm bg-white border-none py-[11px] px-[14px]" name="All" id="">
+                <option value="">All</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Animation">Animation</option>
+                <option value="Comedy">Comedy</option>
+                <option value="Family">Family</option>
+                <option value="Fantasy">Fantasy</option>
+            </select>
+            <select class="max-w-[100px] rounded-sm bg-white border-none py-[11px] px-[14px]" name="All" id="">
+                <option value="">Sort</option>
+                <option value="7.4">7.4</option>
+                <option value="7.9">7.9</option>
+                <option value="6.8">6.8</option>
+                <option value="7.6">7.6</option>
+                <option value="6.4">6.4</option>
+                <option value="6.6">6.6</option>
+            </select>
+            <button class="p-[10px] border-none bg-[#D9534F] rounded-sm ">Search</button>
+        </div>
+    </header>
+    <main class="">
+        <section class="flex flex-wrap gap-[40px] flex-1 max-w-[90%] mx-auto mt-25"></section>
+    </main>
+    <script type="module" src="./movies.js"></script>
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html
